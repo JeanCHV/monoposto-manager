@@ -1,0 +1,118 @@
+{
+	"temporadas": [
+		{
+			"temporada": 2024,
+			"equipos": [
+				"Oracle Red Bull Racing",
+				"McLaren Formula 1 Team",
+				"Scuderia Ferrari HP",
+				"Mercedes-AMG PETRONAS Formula One Team",
+				"Aston Martin Aramco Formula One Team",
+				"BWT Alpine F1 Team",
+				"Williams Racing",
+				"Kick Sauber F1 Team",
+				"MoneyGram Haas F1 Team",
+				"Visa Cash App RB Formula One Team"
+			],
+			"pilotos": [
+				"Max Verstappen",
+				"Sergio Pérez",
+				"Lando Norris",
+				"Oscar Piastri",
+				"Charles Leclerc",
+				"Carlos Sainz Jr.",
+				"Lewis Hamilton",
+				"George Russell",
+				"Fernando Alonso",
+				"Lance Stroll",
+				"Pierre Gasly",
+				"Esteban Ocon",
+				"Alexander Albon",
+				"Franco Colapinto",
+				"Valtteri Bottas",
+				"Zhou Guanyu",
+				"Nico Hülkenberg",
+				"Kevin Magnussen",
+				"Yuki Tsunoda",
+				"Liam Lawson"
+			]
+		},
+		{
+			"temporada": 2025,
+			"equipos": [
+				"Oracle Red Bull Racing",
+				"McLaren Formula 1 Team",
+				"Scuderia Ferrari HP",
+				"Mercedes-AMG PETRONAS Formula One Team",
+				"Aston Martin Aramco Formula One Team",
+				"BWT Alpine Formula 1 Team",
+				"Atlassian Williams Racing",
+				"Stake F1 Team Kick Sauber",
+				"MoneyGram Haas F1 Team",
+				"Visa Cash App Racing Bulls Formula One Team"
+			],
+			"pilotos": [
+				"Max Verstappen",
+				"Yuki Tsunoda",
+				"Lando Norris",
+				"Oscar Piastri",
+				"Charles Leclerc",
+				"Lewis Hamilton",
+				"George Russell",
+				"Andrea Kimi Antonelli",
+				"Fernando Alonso",
+				"Lance Stroll",
+				"Pierre Gasly",
+				"Franco Colapinto",
+				"Alexander Albon",
+				"Carlos Sainz Jr.",
+				"Nico Hülkenberg",
+				"Gabriel Bortoleto",
+				"Oliver Bearman",
+				"Esteban Ocon",
+				"Liam Lawson",
+				"Isack Hadjar"
+			]
+		},
+		{
+			"temporada": 2026,
+			"equipos": [
+				"Oracle Red Bull Racing",
+				"McLaren Mastercard F1 Team",
+				"Scuderia Ferrari HP",
+				"Mercedes-AMG PETRONAS Formula One Team",
+				"Aston Martin Aramco Formula One Team",
+				"BWT Alpine Formula 1 Team",
+				"Atlassian Williams Racing",
+				"Audi Revolut F1 Team",
+				"TGR Haas F1 Team",
+				"Visa Cash App Racing Bulls Formula One Team",
+				"Cadillac Formula 1 Team"
+			],
+			"pilotos": [
+				"Max Verstappen",
+				"Isack Hadjar",
+				"Lando Norris",
+				"Oscar Piastri",
+				"Charles Leclerc",
+				"Lewis Hamilton",
+				"George Russell",
+				"Andrea Kimi Antonelli",
+				"Fernando Alonso",
+				"Lance Stroll",
+				"Pierre Gasly",
+				"Franco Colapinto",
+				"Alexander Albon",
+				"Carlos Sainz Jr.",
+				"Nico Hülkenberg",
+				"Gabriel Bortoleto",
+				"Esteban Ocon",
+				"Oliver Bearman",
+				"Liam Lawson",
+				"Arvid Lindblad",
+				"Sergio Pérez",
+				"Valtteri Bottas"
+			]
+		}
+	]
+}

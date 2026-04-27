@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monoposto Liverys — F1 por Temporada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="recursos/css/style.css">
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo-area">
+                <span class="logo-badge">M</span>
+                <div>
+                    <h1>MONOPOSTO</h1>
+                    <p class="header-subtitle">Livery Pack · Formula 1</p>
+                </div>
+            </div>
+            <a class="header-link" href="https://discord.com/invite/HHQYRhXWWj" target="_blank" rel="noopener">
+                Comunidad
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <h2 class="hero-title">Liverys <span class="accent">F1</span> para Monoposto</h2>
+            <p class="hero-desc">Descargá los packs de liverys oficiales de cada temporada y aplicálos directamente en el juego.</p>
+        </div>
+    </section>
+
+    <main>
+        <div class="seasons-nav" role="tablist" aria-label="Temporadas">
+            <button class="season-tab active" data-year="2024" role="tab" aria-selected="true">2024</button>
+            <button class="season-tab" data-year="2025" role="tab" aria-selected="false">2025</button>
+            <button class="season-tab" data-year="2026" role="tab" aria-selected="false">2026</button>
+        </div>
+
+        <div class="season-info">
+            <span class="info-badge" id="season-label">Temporada 2024</span>
+            <span class="info-stat" id="teams-count"></span>
+        </div>
+
+        <section id="liverys-container" role="tabpanel">
+            <!-- Las liverys se cargan aquí -->
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho para la comunidad de <span class="accent">Monoposto</span> &mdash;
+            <a href="https://discord.com/invite/HHQYRhXWWj" target="_blank" rel="noopener">Únete al Discord</a>
+        </p>
+    </footer>
+
+    <script src="recursos/js/script.js"></script>
+</body>
+</html>
