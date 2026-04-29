@@ -3,115 +3,394 @@
 		{
 			"temporada": 2024,
 			"equipos": [
-				"Oracle Red Bull Racing",
-				"McLaren Formula 1 Team",
-				"Scuderia Ferrari HP",
-				"Mercedes-AMG PETRONAS Formula One Team",
-				"Aston Martin Aramco Formula One Team",
-				"BWT Alpine F1 Team",
-				"Williams Racing",
-				"Kick Sauber F1 Team",
-				"MoneyGram Haas F1 Team",
-				"Visa Cash App RB Formula One Team"
+				{
+					"id":1,
+					"nome":"Oracle Red Bull Racing"
+				},
+				{
+					"id":2,
+					"nome":"McLaren Formula 1 Team"
+				},
+				{
+					"id":3,
+					"nome":"Scuderia Ferrari HP"
+				},
+				{
+					"id":4,
+					"nome":"Mercedes-AMG PETRONAS Formula One Team"
+				},
+				{
+					"id":5,
+					"nome":"Aston Martin Aramco Formula One Team"
+				},
+				{
+					"id":6,
+					"nome":"BWT Alpine F1 Team"
+				},
+				{
+					"id":7,
+					"nome":"Williams Racing"
+				},
+				{
+					"id":8,
+					"nome":"Kick Sauber F1 Team"
+				},
+				{
+					"id":9,
+					"nome":"MoneyGram Haas F1 Team"
+				},
+				{
+					"id":10,
+					"nome":"Visa Cash App RB Formula One Team"
+				}
 			],
 			"pilotos": [
-				"Max Verstappen",
-				"Sergio Pérez",
-				"Lando Norris",
-				"Oscar Piastri",
-				"Charles Leclerc",
-				"Carlos Sainz Jr.",
-				"Lewis Hamilton",
-				"George Russell",
-				"Fernando Alonso",
-				"Lance Stroll",
-				"Pierre Gasly",
-				"Esteban Ocon",
-				"Alexander Albon",
-				"Franco Colapinto",
-				"Valtteri Bottas",
-				"Zhou Guanyu",
-				"Nico Hülkenberg",
-				"Kevin Magnussen",
-				"Yuki Tsunoda",
-				"Liam Lawson"
+				{
+					"id":1,
+					"nome":"Max Verstappen"
+				},
+				{
+					"id":2,
+					"nome":"Sergio Pérez"
+				},
+				{
+					"id":3,
+					"nome":"Lando Norris"
+				},
+				{
+					"id":4,
+					"nome":"Oscar Piastri"
+				},
+				{
+					"id":5,
+					"nome":"Charles Leclerc"
+				},
+				{
+					"id":6,
+					"nome":"Carlos Sainz Jr."
+				},
+				{
+					"id":7,
+					"nome":"Lewis Hamilton"
+				},
+				{
+					"id":8,
+					"nome":"George Russell"
+				},
+				{
+					"id":9,
+					"nome":"Fernando Alonso"
+				},
+				{
+					"id":10,
+					"nome":"Lance Stroll"
+				},
+				{
+					"id":11,
+					"nome":"Pierre Gasly"
+				},
+				{
+					"id":12,
+					"nome":"Esteban Ocon"
+				},
+				{
+					"id":13,
+					"nome":"Alexander Albon"
+				},
+				{
+					"id":14,
+					"nome":"Franco Colapinto"
+				},
+				{
+					"id":15,
+					"nome":"Valtteri Bottas"
+				},
+				{
+					"id":16,
+					"nome":"Zhou Guanyu"
+				},
+				{
+					"id":17,
+					"nome":"Nico Hülkenberg"
+				},
+				{
+					"id":18,
+					"nome":"Kevin Magnussen"
+				},
+				{
+					"id":19,
+					"nome":"Yuki Tsunoda"
+				},
+				{
+					"id":20,
+					"nome":"Liam Lawson"
+				}
 			]
 		},
 		{
 			"temporada": 2025,
 			"equipos": [
-				"Oracle Red Bull Racing",
-				"McLaren Formula 1 Team",
-				"Scuderia Ferrari HP",
-				"Mercedes-AMG PETRONAS Formula One Team",
-				"Aston Martin Aramco Formula One Team",
-				"BWT Alpine Formula 1 Team",
-				"Atlassian Williams Racing",
-				"Stake F1 Team Kick Sauber",
-				"MoneyGram Haas F1 Team",
-				"Visa Cash App Racing Bulls Formula One Team"
+				{
+					"id":1,
+					"nome":"Oracle Red Bull Racing"
+				},
+				{
+					"id":2,
+					"nome":"McLaren Formula 1 Team"
+				},
+				{
+					"id":3,
+					"nome":"Scuderia Ferrari HP"
+				},
+				{
+					"id":4,
+					"nome":"Mercedes-AMG PETRONAS Formula One Team"
+				},
+				{
+					"id":5,
+					"nome":"Aston Martin Aramco Formula One Team"
+				},
+				{
+					"id":6,
+					"nome":"BWT Alpine Formula 1 Team"
+				},
+				{
+					"id":7,
+					"nome":"Atlassian Williams Racing"
+				},
+				{
+					"id":8,
+					"nome":"Stake F1 Team Kick Sauber"
+				},
+				{
+					"id":9,
+					"nome":"MoneyGram Haas F1 Team"
+				},
+				{
+					"id":10,
+					"nome":"Visa Cash App Racing Bulls Formula One Team"
+				}
 			],
 			"pilotos": [
-				"Max Verstappen",
-				"Yuki Tsunoda",
-				"Lando Norris",
-				"Oscar Piastri",
-				"Charles Leclerc",
-				"Lewis Hamilton",
-				"George Russell",
-				"Andrea Kimi Antonelli",
-				"Fernando Alonso",
-				"Lance Stroll",
-				"Pierre Gasly",
-				"Franco Colapinto",
-				"Alexander Albon",
-				"Carlos Sainz Jr.",
-				"Nico Hülkenberg",
-				"Gabriel Bortoleto",
-				"Oliver Bearman",
-				"Esteban Ocon",
-				"Liam Lawson",
-				"Isack Hadjar"
+				{
+					"id":1,
+					"nome":"Max Verstappen"
+				},
+				{
+					"id":2,
+					"nome":"Yuki Tsunoda"
+				},
+				{
+					"id":3,
+					"nome":"Lando Norris"
+				},
+				{
+					"id":4,
+					"nome":"Oscar Piastri"
+				},
+				{
+					"id":5,
+					"nome":"Charles Leclerc"
+				},
+				{
+					"id":6,
+					"nome":"Lewis Hamilton"
+				},
+				{
+					"id":7,
+					"nome":"George Russell"
+				},
+				{
+					"id":8,
+					"nome":"Andrea Kimi Antonelli"
+				},
+				{
+					"id":9,
+					"nome":"Fernando Alonso"
+				},
+				{
+					"id":10,
+					"nome":"Lance Stroll"
+				},
+				{
+					"id":11,
+					"nome":"Pierre Gasly"
+				},
+				{
+					"id":12,
+					"nome":"Franco Colapinto"
+				},
+				{
+					"id":13,
+					"nome":"Alexander Albon"
+				},
+				{
+					"id":14,
+					"nome":"Carlos Sainz Jr."
+				},
+				{
+					"id":15,
+					"nome":"Nico Hülkenberg"
+				},
+				{
+					"id":16,
+					"nome":"Gabriel Bortoleto"
+				},
+				{
+					"id":17,
+					"nome":"Oliver Bearman"
+				},
+				{
+					"id":18,
+					"nome":"Esteban Ocon"
+				},
+				{
+					"id":19,
+					"nome":"Liam Lawson"
+				},
+				{
+					"id":20,
+					"nome":"Isack Hadjar"
+				}
 			]
 		},
 		{
 			"temporada": 2026,
 			"equipos": [
-				"Oracle Red Bull Racing",
-				"McLaren Mastercard F1 Team",
-				"Scuderia Ferrari HP",
-				"Mercedes-AMG PETRONAS Formula One Team",
-				"Aston Martin Aramco Formula One Team",
-				"BWT Alpine Formula 1 Team",
-				"Atlassian Williams Racing",
-				"Audi Revolut F1 Team",
-				"TGR Haas F1 Team",
-				"Visa Cash App Racing Bulls Formula One Team",
-				"Cadillac Formula 1 Team"
+				{
+					"id":1,
+					"nome":"Oracle Red Bull Racing"
+				},
+				{
+					"id":2,
+					"nome":"McLaren Mastercard F1 Team"
+				},
+				{
+					"id":3,
+					"nome":"Scuderia Ferrari HP"
+				},
+				{
+					"id":4,
+					"nome":"Mercedes-AMG PETRONAS Formula One Team"
+				},
+				{
+					"id":5,
+					"nome":"Aston Martin Aramco Formula One Team"
+				},
+				{
+					"id":6,
+					"nome":"BWT Alpine Formula 1 Team"
+				},
+				{
+					"id":7,
+					"nome":"Atlassian Williams Racing"
+				},
+				{
+					"id":8,
+					"nome":"Audi Revolut F1 Team"
+				},
+				{
+					"id":9,
+					"nome":"TGR Haas F1 Team"
+				},
+				{
+					"id":10,
+					"nome":"Visa Cash App Racing Bulls Formula One Team"
+				},
+				{
+					"id":11,
+					"nome":"Cadillac Formula 1 Team"
+				}
 			],
 			"pilotos": [
-				"Max Verstappen",
-				"Isack Hadjar",
-				"Lando Norris",
-				"Oscar Piastri",
-				"Charles Leclerc",
-				"Lewis Hamilton",
-				"George Russell",
-				"Andrea Kimi Antonelli",
-				"Fernando Alonso",
-				"Lance Stroll",
-				"Pierre Gasly",
-				"Franco Colapinto",
-				"Alexander Albon",
-				"Carlos Sainz Jr.",
-				"Nico Hülkenberg",
-				"Gabriel Bortoleto",
-				"Esteban Ocon",
-				"Oliver Bearman",
-				"Liam Lawson",
-				"Arvid Lindblad",
-				"Sergio Pérez",
-				"Valtteri Bottas"
+				{
+					"id":1,
+					"nome":"Max Verstappen"
+				},
+				{
+					"id":2,
+					"nome":"Isack Hadjar"
+				},
+				{
+					"id":3,
+					"nome":"Lando Norris"
+				},
+				{
+					"id":4,
+					"nome":"Oscar Piastri"
+				},
+				{
+					"id":5,
+					"nome":"Charles Leclerc"
+				},
+				{
+					"id":6,
+					"nome":"Lewis Hamilton"
+				},
+				{
+					"id":7,
+					"nome":"George Russell"
+				},
+				{
+					"id":8,
+					"nome":"Andrea Kimi Antonelli"
+				},
+				{
+					"id":9,
+					"nome":"Fernando Alonso"
+				},
+				{
+					"id":10,
+					"nome":"Lance Stroll"
+				},
+				{
+					"id":11,
+					"nome":"Pierre Gasly"
+				},
+				{
+					"id":12,
+					"nome":"Franco Colapinto"
+				},
+				{
+					"id":13,
+					"nome":"Alexander Albon"
+				},
+				{
+					"id":14,
+					"nome":"Carlos Sainz Jr."
+				},
+				{
+					"id":15,
+					"nome":"Nico Hülkenberg"
+				},
+				{
+					"id":16,
+					"nome":"Gabriel Bortoleto"
+				},
+				{
+					"id":17,
+					"nome":"Esteban Ocon"
+				},
+				{
+					"id":18,
+					"nome":"Oliver Bearman"
+				},
+				{
+					"id":19,
+					"nome":"Liam Lawson"
+				},
+				{
+					"id":20,
+					"nome":"Arvid Lindblad"
+				},
+				{
+					"id":21,
+					"nome":"Sergio Pérez"
+				},
+				{
+					"id":22,
+					"nome":"Valtteri Bottas"
+				}
 			]
 		}
 	]

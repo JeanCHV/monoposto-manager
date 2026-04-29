@@ -2,68 +2,6 @@
    MONOPOSTO LIVERYS — script.js
    ============================================= */
 
-// Colores oficiales por equipo
-const TEAM_COLORS = {
-    'Oracle Red Bull Racing':                          '#3671C6',
-    'McLaren Formula 1 Team':                          '#FF8000',
-    'McLaren Mastercard F1 Team':                      '#FF8000',
-    'Scuderia Ferrari HP':                             '#E8002D',
-    'Mercedes-AMG PETRONAS Formula One Team':          '#27F4D2',
-    'Aston Martin Aramco Formula One Team':            '#229971',
-    'BWT Alpine F1 Team':                              '#FF87BC',
-    'BWT Alpine Formula 1 Team':                       '#FF87BC',
-    'Williams Racing':                                 '#64C4FF',
-    'Atlassian Williams Racing':                       '#64C4FF',
-    'Kick Sauber F1 Team':                             '#52E252',
-    'Stake F1 Team Kick Sauber':                       '#52E252',
-    'Audi Revolut F1 Team':                            '#999999',
-    'MoneyGram Haas F1 Team':                          '#B6BABD',
-    'TGR Haas F1 Team':                                '#B6BABD',
-    'Visa Cash App RB Formula One Team':               '#6692FF',
-    'Visa Cash App Racing Bulls Formula One Team':     '#6692FF',
-    'Cadillac Formula 1 Team':                         '#B0002E',
-};
-
-// Pilotos asociados a cada equipo por temporada
-const DRIVERS = {
-    2024: {
-        'Oracle Red Bull Racing':                       ['Max Verstappen', 'Sergio Pérez'],
-        'McLaren Formula 1 Team':                       ['Lando Norris', 'Oscar Piastri'],
-        'Scuderia Ferrari HP':                          ['Charles Leclerc', 'Carlos Sainz Jr.'],
-        'Mercedes-AMG PETRONAS Formula One Team':       ['Lewis Hamilton', 'George Russell'],
-        'Aston Martin Aramco Formula One Team':         ['Fernando Alonso', 'Lance Stroll'],
-        'BWT Alpine F1 Team':                           ['Pierre Gasly', 'Esteban Ocon'],
-        'Williams Racing':                              ['Alexander Albon', 'Franco Colapinto'],
-        'Kick Sauber F1 Team':                          ['Valtteri Bottas', 'Zhou Guanyu'],
-        'MoneyGram Haas F1 Team':                       ['Nico Hülkenberg', 'Kevin Magnussen'],
-        'Visa Cash App RB Formula One Team':            ['Yuki Tsunoda', 'Liam Lawson'],
-    },
-    2025: {
-        'Oracle Red Bull Racing':                       ['Max Verstappen', 'Yuki Tsunoda'],
-        'McLaren Formula 1 Team':                       ['Lando Norris', 'Oscar Piastri'],
-        'Scuderia Ferrari HP':                          ['Charles Leclerc', 'Lewis Hamilton'],
-        'Mercedes-AMG PETRONAS Formula One Team':       ['George Russell', 'Andrea Kimi Antonelli'],
-        'Aston Martin Aramco Formula One Team':         ['Fernando Alonso', 'Lance Stroll'],
-        'BWT Alpine Formula 1 Team':                    ['Pierre Gasly', 'Franco Colapinto'],
-        'Atlassian Williams Racing':                    ['Alexander Albon', 'Carlos Sainz Jr.'],
-        'Stake F1 Team Kick Sauber':                    ['Nico Hülkenberg', 'Gabriel Bortoleto'],
-        'MoneyGram Haas F1 Team':                       ['Oliver Bearman', 'Esteban Ocon'],
-        'Visa Cash App Racing Bulls Formula One Team':  ['Liam Lawson', 'Isack Hadjar'],
-    },
-    2026: {
-        'Oracle Red Bull Racing':                       ['Max Verstappen', 'Isack Hadjar'],
-        'McLaren Mastercard F1 Team':                   ['Lando Norris', 'Oscar Piastri'],
-        'Scuderia Ferrari HP':                          ['Charles Leclerc', 'Lewis Hamilton'],
-        'Mercedes-AMG PETRONAS Formula One Team':       ['George Russell', 'Andrea Kimi Antonelli'],
-        'Aston Martin Aramco Formula One Team':         ['Fernando Alonso', 'Lance Stroll'],
-        'BWT Alpine Formula 1 Team':                    ['Pierre Gasly', 'Franco Colapinto'],
-        'Atlassian Williams Racing':                    ['Alexander Albon', 'Carlos Sainz Jr.'],
-        'Audi Revolut F1 Team':                         ['Nico Hülkenberg', 'Gabriel Bortoleto'],
-        'TGR Haas F1 Team':                             ['Esteban Ocon', 'Oliver Bearman'],
-        'Visa Cash App Racing Bulls Formula One Team':  ['Liam Lawson', 'Arvid Lindblad'],
-        'Cadillac Formula 1 Team':                      ['Sergio Pérez', 'Valtteri Bottas'],
-    },
-};
 
 let temporadasData = null;
 
@@ -73,9 +11,9 @@ async function cargarDatos() {
     mostrarLiverys('2024');
 }
 
-function getEquipos(year) {
-    const t = temporadasData.temporadas.find(t => t.temporada === parseInt(year));
-    return t ? t.equipos : [];
+
+function getTemporada(year) {
+    return temporadasData.temporadas.find(t => t.temporada === parseInt(year));
 }
 
 function initials(nombre) {
@@ -90,23 +28,55 @@ function mostrarLiverys(temporada) {
     container.innerHTML = '';
     label.textContent   = `Temporada ${temporada}`;
 
-    const equipos = getEquipos(temporada);
-    countEl.textContent = `${equipos.length} equipos`;
-
-    if (!equipos.length) {
+    const tempData = getTemporada(temporada);
+    if (!tempData || !tempData.equipos || tempData.equipos.length === 0) {
         container.innerHTML = `
             <div class="empty-state">
                 <p>No hay liverys cargadas para esta temporada.</p>
             </div>`;
+        countEl.textContent = '0 equipos';
         return;
     }
 
-    const pilotos = DRIVERS[parseInt(temporada)] || {};
+    const equipos = tempData.equipos;
+    countEl.textContent = `${equipos.length} equipos`;
 
-    equipos.forEach(equipo => {
-        const color    = TEAM_COLORS[equipo] || '#555555';
-        const drivers  = pilotos[equipo] || [];
-        const drText   = drivers.length ? drivers.join(' · ') : 'Pilotos por confirmar';
+    // Mapear pilotos a equipos
+    // Si el equipo tiene un array de pilotos, úsalo; si no, busca por nombre
+    let pilotosPorEquipo = {};
+    if (Array.isArray(tempData.pilotos)) {
+        // Si los pilotos tienen equipo asignado en el objeto, úsalo
+        tempData.pilotos.forEach(p => {
+            if (p.equipo) {
+                if (!pilotosPorEquipo[p.equipo]) pilotosPorEquipo[p.equipo] = [];
+                pilotosPorEquipo[p.equipo].push(p.nome);
+            }
+        });
+    }
+
+    equipos.forEach((equipoObj, idx) => {
+        // Puede ser string o {id, nome, color}
+        const equipo = typeof equipoObj === 'string' ? equipoObj : equipoObj.nome;
+        const color  = equipoObj.color || '#555555';
+        // Pilotos: si el equipo tiene pilotos en el objeto, úsalos; si no, busca por nombre
+        let drivers = [];
+        if (equipoObj.pilotos && Array.isArray(equipoObj.pilotos)) {
+            drivers = equipoObj.pilotos;
+        } else if (pilotosPorEquipo[equipo]) {
+            drivers = pilotosPorEquipo[equipo];
+        } else if (Array.isArray(tempData.pilotos)) {
+            // Buscar por nombre si no hay asignación directa
+            drivers = tempData.pilotos.filter(p => p.equipo === equipo).map(p => p.nome);
+        }
+        const drText = drivers.length ? drivers.join(' · ') : 'Pilotos por confirmar';
+
+        // Sprite: cada logo es de 256x256px, en un grid de 4x3 (para 10 equipos sobra espacio)
+        // El orden es el mismo que el array de equipos
+        const logoSize = 256;
+        const logosPerRow = 4;
+        const row = Math.floor(idx / logosPerRow);
+        const col = idx % logosPerRow;
+        const bgPos = `-${col * logoSize}px -${row * logoSize}px`;
 
         // Ruta de descarga — cuando existan los archivos, cambiá tieneDescarga a true
         const archivo       = `recursos/liverys/${temporada}/${equipo.replace(/\s+/g, '_')}.zip`;
@@ -117,7 +87,7 @@ function mostrarLiverys(temporada) {
         card.innerHTML = `
             <div class="card-color-bar" style="background:${color}"></div>
             <div class="card-img-wrap">
-                <span class="card-placeholder">${initials(equipo)}</span>
+                <span class="team-logo-sprite" style="background-image:url('recursos/img/2024/team_logos.png');background-position:${bgPos};"></span>
             </div>
             <div class="card-body">
                 <div class="card-team">${equipo}</div>
